@@ -35,7 +35,9 @@ Generate an exhaustive guest research brief including:
 4. Overlooked Insights: Failures or early company pivots rarely highlighted in PR profiles.
 5. Conversation Traps to Avoid: Questions they have answered 100+ times on other shows.
 ```
-> 💡 *Need instant guest intelligence? Try the **[Podfloww AI Guest Research Tool](https://podfloww.com/features/guest-research)**.*
+> 🛠️ **Automate in Podfloww**: Generate automated, citation-backed guest research briefs in 60 seconds with **[Podfloww AI Guest Research](https://podfloww.com/features/guest-research)** →
+
+---
 
 ### Prompt 1.2: The High-Ticket Case Study Deconstruction
 ```text
@@ -46,12 +48,16 @@ Generate 8 sequential questions that deconstruct the exact tactical timeline:
 - The unit economics and customer acquisition bottleneck that almost killed the company.
 - The exact customer retention playbook used to reduce churn below 3%.
 ```
+> 🛠️ **Automate in Podfloww**: Build deep, customized B2B interview question roadmaps with **[Podfloww AI Questions Generator](https://podfloww.com/features/podcast-questions-generator)** →
+
+---
 
 ### Prompt 1.3: The Contrarian Industry Prediction
 ```text
 Help me draft 5 thought-provoking questions asking [Guest Name] to predict how [Industry] will be completely disrupted by 2027. 
 Focus on obsolete software categories, shifting buyer behavior, and talent automation.
 ```
+> 🛠️ **Automate in Podfloww**: Discover breakout topics and validated conversation angles using **[Podfloww Trending Topic Finder](https://podfloww.com/features/trending-topic-finder)** →
 
 ---
 
@@ -62,6 +68,9 @@ Focus on obsolete software categories, shifting buyer behavior, and talent autom
 Our guest is an engineer/founder working on [Complex Technical Subject, e.g., Agentic AI, Local LLM RAG, Quantum Computing]. 
 Write 4 conversational bridge questions that allow them to explain high-level technical architecture using relatable, non-technical analogies for business leaders and creators.
 ```
+> 🛠️ **Automate in Podfloww**: Translate complex founder stories into captivating interview questions with **[Podfloww Questions Generator](https://podfloww.com/features/podcast-questions-generator)** →
+
+---
 
 ### Prompt 2.2: The Uncomfortable Founder Dilemma
 ```text
@@ -71,6 +80,9 @@ Focus on:
 - The tradeoff between technical debt and speed to market in competitive cycles.
 - A core assumption about their product in 2024 that turned out to be completely wrong by 2027.
 ```
+> 🛠️ **Automate in Podfloww**: Generate provocative, founder-specific interview question banks in **[Podfloww Questions Studio](https://podfloww.com/features/podcast-questions-generator)** →
+
+---
 
 ### Prompt 2.3: The Product Teardown Series
 ```text
@@ -82,6 +94,7 @@ Generate a structured 5-point evaluation framework covering:
 4. Pricing page transparency and tier psychology.
 5. One feature they should immediately kill.
 ```
+> 🛠️ **Automate in Podfloww**: Structure product teardowns, solo breakdowns, and case studies with **[Podfloww Episode Generator](https://podfloww.com/features/podcast-episode-generator)** →
 
 ---
 
@@ -97,7 +110,9 @@ Structure into 4 distinct acts:
 - Act 4 (16:00 - 20:00): The Implementation Challenge & One-Sentence Takeaway.
 Include conversational vocal pauses, rhetorical questions, and spoken transition phrases.
 ```
-> 📝 *Need structured narrative roadmaps? Use the **[Podfloww AI Podcast Script Generator](https://podfloww.com/features/podcast-script-generator)**.*
+> 🛠️ **Automate in Podfloww**: Turn rough voice notes and ideas into complete 20-minute episode roadmaps with **[Podfloww AI Script Generator](https://podfloww.com/features/podcast-script-generator)** →
+
+---
 
 ### Prompt 3.2: The Vulnerable Narrative Memoir
 ```text
@@ -108,6 +123,9 @@ Draft a conversational narrative outline focusing on sensory details:
 - The counterintuitive realization that led to a breakthrough.
 - An honest message directly to the listener currently in the messy middle.
 ```
+> 🛠️ **Automate in Podfloww**: Research storytelling hooks, psychological frameworks, and emotional narrative arcs with **[Podfloww Solo Research](https://podfloww.com/features/solo-podcast-research)** →
+
+---
 
 ### Prompt 3.3: The Weekly Industry "Hot Take" Roundup
 ```text
@@ -119,6 +137,7 @@ Draft a punchy 15-minute solo commentary script. For each story:
 - Explain why the consensus is short-sighted.
 - Deliver the 'Second-Order Effect' that creators and entrepreneurs should prepare for in 2027.
 ```
+> 🛠️ **Automate in Podfloww**: Spot viral news angles and generate counter-intuitive commentary with **[Podfloww Trending Topic Finder](https://podfloww.com/features/trending-topic-finder)** →
 
 ---
 
@@ -131,19 +150,25 @@ Host A is 'The Anchor' (paces the show, asks clarifying questions, watches time)
 Host B is 'The Storyteller' (brings raw hot takes, personal anecdotes, contrarian views).
 Generate an episode agenda with distinct speaking prompts, transition questions for Host A, and emotional debate sparks for Host B.
 ```
-> 👥 *Read our complete masterclass: **[How to Start a Podcast with a Co-Host in 2027](https://podfloww.com/blog/how-to-start-a-podcast-with-a-co-host)**.*
+> 🛠️ **Automate in Podfloww**: Keep conversation flowing and balance airtime with real-time cues using the **[Podfloww AI Co-Host Companion](https://podfloww.com/features/podcast-ai-cohost)** →
+
+---
 
 ### Prompt 4.2: The "Playful Disagreement" Spark
 ```text
 Create 4 controversial but lighthearted debate questions for two co-hosts in [Niche]. 
 Ensure both sides have equally strong, defensible arguments so neither host comes across as unreasonable.
 ```
+> 🛠️ **Automate in Podfloww**: Generate spontaneous debate prompts and live counter-arguments with **[Podfloww AI Co-Host](https://podfloww.com/features/podcast-ai-cohost)** →
+
+---
 
 ### Prompt 4.3: The In-Studio Non-Verbal Transition Map
 ```text
 We frequently interrupt each other while recording. 
 Generate a list of 5 silent hand-signal protocols and 5 conversational hand-off phrases (e.g., 'Before we leave this point, what did you see on the ground?') that transition speaking turns seamlessly without overlapping vocals.
 ```
+> 🛠️ **Automate in Podfloww**: Outline multi-speaker episodes with designated handoff cues in **[Podfloww AI Script Studio](https://podfloww.com/features/podcast-script-generator)** →
 
 ---
 
@@ -158,12 +183,16 @@ Draft a three-act narrative script outline:
 - Act 3: The Forensic Turning Point (The single piece of evidence that broke the case open).
 End with an evocative ethical question about the broader societal implications.
 ```
+> 🛠️ **Automate in Podfloww**: Map out cinematic narrative arcs and atmospheric beats with **[Podfloww Episode Generator](https://podfloww.com/features/podcast-episode-generator)** →
+
+---
 
 ### Prompt 5.2: The Cliffhanger Episode Transition
 ```text
 Write 3 cinematic 20-second closing narrations for Part 1 of a two-part investigative series about [Subject]. 
 Leave the listener on a razor-sharp cliffhanger that makes listening to Part 2 irresistible.
 ```
+> 🛠️ **Automate in Podfloww**: Craft dramatic opening hooks and closing cliffhangers with **[Podfloww Hook & Intro Writer](https://podfloww.com/features/hook-intro-writer)** →
 
 ---
 
@@ -177,13 +206,16 @@ Strict Rules:
 - Start in the middle of intense action or an astonishing statement.
 - End with an open curiosity loop that compels headphone listeners to stay past the 60-second mark.
 ```
-> ⚡ *Draft instant hooks with the **[Podfloww AI Hook & Intro Writer](https://podfloww.com/features/hook-intro-writer)**.*
+> 🛠️ **Automate in Podfloww**: Generate high-retention opening hooks in seconds with **[Podfloww Hook & Intro Writer](https://podfloww.com/features/hook-intro-writer)** →
+
+---
 
 ### Prompt 6.2: The "Astonishing Statistic" Cold Open
 ```text
 I am discussing [Topic, e.g., Freelancer Burnout in 2027]. 
 Write an opening hook script that starts with a shocking verified data point, immediately connects it to the listener's daily frustration, and introduces the guest as the person who solved it.
 ```
+> 🛠️ **Automate in Podfloww**: Craft curiosity openers and teaser hooks with the **[Podfloww Hook & Intro Studio](https://podfloww.com/features/hook-intro-writer)** →
 
 ---
 
@@ -200,7 +232,9 @@ For each clip:
 2. The 3-second text overlay hook (maximum 6 words).
 3. The emotional trigger (Curiosity, Outrage, Inspiration, or Counter-Intuitive Truth).
 ```
-> ✂️ *Automatically detect hooks and reframe active speakers in 9:16 with the **[Podfloww Video Repurposing Tool](https://podfloww.com/features/podcast-repurposing-tool)**.*
+> 🛠️ **Automate in Podfloww**: Automatically extract high-retention clips, frame active speakers in 9:16, and generate word-by-word animated captions with **[Podfloww Video Repurposing Tool](https://podfloww.com/features/podcast-repurposing-tool)** →
+
+---
 
 ### Prompt 7.2: Text Overlay Hook Generator for Vertical Video
 ```text
@@ -210,6 +244,7 @@ Examples:
 - 'The 90-second fix for [Problem]'
 - 'Why your [Industry] strategy is dead'
 ```
+> 🛠️ **Automate in Podfloww**: Create viral caption animations and punchy overlay titles with **[Podfloww Short-Form Repurposer](https://podfloww.com/features/podcast-repurposing-tool)** →
 
 ---
 
@@ -226,6 +261,9 @@ Generate professional, SEO-optimized podcast show notes:
 3. YouTube & Spotify Chapter Timestamps (0:00 Introduction, etc.) with clickable, curiosity-inducing titles.
 4. Mentioned Resources & Links section.
 ```
+> 🛠️ **Automate in Podfloww**: Generate search-friendly show notes, timestamps, and multi-channel summaries in one click with **[Podfloww Marketing Tool](https://podfloww.com/features/podcast-marketing-tool)** →
+
+---
 
 ### Prompt 8.2: Search-Optimized Episode Titles (Click-Worthy & Honest)
 ```text
@@ -235,6 +273,7 @@ Follow these proven formats:
 - The Warning Formula: The Biggest Mistake Killing Your [Result]
 - The Insider Breakdown: Inside the Strategy That [Specific Achievement]
 ```
+> 🛠️ **Automate in Podfloww**: Brainstorm high-CTR episode names and search-optimized titles with **[Podfloww Podcast Name & Title Generator](https://podfloww.com/features/podcast-name-generator)** →
 
 ---
 
@@ -249,12 +288,18 @@ Rules:
 - Provide social proof: [Mention Audience Size / Previous Notable Guests].
 - Low-friction Call to Action (e.g., 'Open to a 10-minute check-in?').
 ```
+> 🛠️ **Automate in Podfloww**: Discover vetted guests and generate personalized outreach pitches with **[Podfloww Guest Finder](https://podfloww.com/features/podcast-guest-finder)** →
+
+---
 
 ### Prompt 9.2: The Frictionless Follow-Up (Day 4)
 ```text
 Write a 3-sentence polite follow-up email to a busy executive who hasn't replied to our initial podcast invitation. 
 Keep it warm, acknowledge their packed schedule, and reiterate the single biggest benefit to their personal brand.
 ```
+> 🛠️ **Automate in Podfloww**: Automate guest email cadences and follow-up sequences with **[Podfloww Marketing & Outreach Suite](https://podfloww.com/features/podcast-marketing-tool)** →
+
+---
 
 ### Prompt 9.3: The Post-Interview Asset Package Email
 ```text
@@ -264,6 +309,7 @@ Include:
 - Links to their custom 9:16 vertical video clips and quote cards.
 - A genuine note of gratitude for their time.
 ```
+> 🛠️ **Automate in Podfloww**: Package vertical clips, quote cards, and social copy for your guests automatically with **[Podfloww Repurposing Tool](https://podfloww.com/features/podcast-repurposing-tool)** →
 
 ---
 
